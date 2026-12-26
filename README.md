@@ -1,13 +1,13 @@
 <a href="https://guilhermeluan.dev"><img src="https://guilhermeluan.dev/preview.jpg" alt="Portfólio de Guilherme Luan: De dia, produto e IA. Em casa, um servidor para cuidar." width="100%"></a>
 
-## Olá, eu sou Guilherme Luan 👋
+## Olá, eu sou Guilherme Luan
 
 Engenheiro de software em Brasília, com foco em **produto e IA**. Começo pelo problema de quem usa e levo a solução até o fim: tela, API, banco de dados e IA.
 
-- 💼 Trabalho na Âncora Condomínios, em uma plataforma para administradoras de condomínio
-- 🏛️ Antes, desenvolvi sistemas usados por órgãos públicos na Singular GovTech
-- 🐧 Em casa, cuido de um servidor com Linux e Docker, e escrevo ferramentas para ele
-- 🎓 Curso Engenharia de Software na Universidade Católica de Brasília e tenho a certificação AWS Cloud Practitioner
+- Trabalho na Âncora Condomínios, em uma plataforma para administradoras de condomínio
+- Antes, desenvolvi sistemas usados por órgãos públicos na Singular GovTech
+- Em casa, cuido de um servidor com Linux e Docker, e escrevo ferramentas para ele
+- Curso Engenharia de Software na Universidade Católica de Brasília e tenho a certificação AWS Cloud Practitioner
 
 ### Projetos
 
